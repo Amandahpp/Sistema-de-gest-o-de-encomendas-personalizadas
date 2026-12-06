@@ -1,8 +1,7 @@
 # Diagrama de classes — modelo conceitual
 
-![Modelo conceitual](diagrama-conceitual.png)
+![Modelo conceitual](diagrama-conceitual.drawio.png)
 
-*Figura 2 — [IMAGEM: exporte do draw.io com este nome]. Entidades do domínio e seus relacionamentos, sem atributos nem métodos. `Usuario` é abstrata e generaliza `Atendente`, `ResponsavelProducao` e `Administrador`.*
 
 ## Entidades e casos de uso
 
