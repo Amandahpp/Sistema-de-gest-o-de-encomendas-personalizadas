@@ -1,6 +1,6 @@
 # Diagrama de classes — modelo conceitual
 
-![Modelo conceitual](diagrama-conceitual.drawio.png)
+![Modelo conceitual](diagramadeclasses.drawio.png)
 
 
 ## Entidades e casos de uso
