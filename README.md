@@ -1,8 +1,8 @@
 # Sistema de Gestão de Encomendas Personalizadas
 
-**Disciplina:** [PREENCHER] — [PREENCHER curso] — [PREENCHER semestre]
+**Disciplina:** Analise e Projetos de Sistemas — Ciência da Computação
 **Professor:** [PREENCHER]
-**Aluno:** [PREENCHER]
+**Aluno:** Amanda Andreis Hoppe
 
 ## 1. Sobre o projeto
 
@@ -46,9 +46,9 @@ Modelar um sistema de gestão de encomendas personalizadas que centralize as inf
 
 ## 6. Documentação
 
-Toda a documentação está reunida em [**DocumentacaoProjeto.md**](DocumentacaoProjeto.md), que referencia cada pasta do projeto.
+Toda a documentação está reunida em [**Docs.md**](Docs..md), que referencia cada pasta do projeto.
 
 ## 7. Declaração de uso de IA
 
-- **Ferramenta e modelo:** [PREENCHER, ex.: Claude]
-- **Em quais partes:** [PREENCHER, ex.: revisão dos diagramas e dos requisitos e organização da documentação. As decisões de escopo e de modelagem foram minhas.]
+- **Ferramenta e modelo:** Claude
+- **Em quais partes:** revisão dos diagramas e dos requisitos e organização da documentação. As decisões de escopo e de modelagem foram minhas.
