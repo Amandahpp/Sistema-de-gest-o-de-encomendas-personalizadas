@@ -1,11 +1,13 @@
-## 9. Modelagem UML
+# Modelagem UML
 
-O estudo de caso poderá utilizar os seguintes diagramas UML:
+O projeto usa os seguintes diagramas, todos elaborados a partir dos requisitos e das regras de negócio:
 
-- **Diagrama de casos de uso:** apresenta os atores e as funcionalidades disponíveis.
-- **Diagrama de classes:** representa as principais entidades, seus atributos, métodos e relacionamentos.
-- **Diagrama de sequência:** demonstra a interação entre os atores e os componentes do sistema durante o registro e a aprovação de uma encomenda.
-- **Diagrama de atividades:** representa o fluxo de trabalho desde a solicitação do orçamento até a entrega do produto.
-- **Diagrama de estados:** demonstra as possíveis mudanças de estado de uma encomenda ao longo de seu ciclo de vida.
+| Diagrama | Finalidade | Arquivo |
+| --- | --- | --- |
+| Casos de uso | Mostra os atores e as funcionalidades. | [caso-de-uso/documentacaoCasoDeUso.md](../caso-de-uso/documentacaoCasoDeUso.md) |
+| Classes — conceitual | Entidades do domínio e seus relacionamentos. | [diagrama-de-classes-conceitual/documentacao-conceitual.md](../diagrama-de-classes-conceitual/documentacao-conceitual.md) |
+| Classes — domínio | Atributos, métodos e multiplicidades. | [Diagrama-De_Classes/documentacao-diagrama-de-classes.md](../Diagrama-De_Classes/documentacao-diagrama-de-classes.md) |
+| Máquina de estados | Ciclo de vida da encomenda. | [diagrama-de-maquina-de-estados/documentacao-maquina-de-estados.md](../diagrama-de-maquina-de-estados/documentacao-maquina-de-estados.md) |
+| Mapa do site | Navegação entre as telas do protótipo. | [prototipo/mapa-do-site.md](../prototipo/mapa-do-site.md) |
 
-Os diagramas serão elaborados com base nos requisitos e nas regras de negócio definidos para o estudo de caso.
+Os diagramas de sequência e de atividades podem ser acrescentados em uma evolução do projeto. [REMOVA esta frase se não for fazer]
