@@ -1,8 +1,6 @@
 # Casos de uso
 
-![Diagrama de casos de uso](diagrama-de-casos-de-uso.png)
-
-*Figura 1 — [IMAGEM: exporte o diagrama do draw.io com este nome]. Atores: Atendente, Responsável pela produção, Administrador, Usuário (abstrato) e Cliente (externo). UC05 é estendido por UC03; UC08, UC09 e UC10 incluem UC11.*
+![Diagrama de casos de uso](diagramacasosdeuso.drawio.png)
 
 | UC | Nome | Ator principal | Requisitos e regras |
 | --- | --- | --- | --- |
