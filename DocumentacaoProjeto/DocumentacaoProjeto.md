@@ -15,8 +15,8 @@
 | 9 | Diagrama de classes — modelo de domínio | [Diagrama-De_Classes/documentacao-diagrama-de-classes.md](Diagrama-De_Classes/documentacao-diagrama-de-classes.md) |
 | 10 | Máquina de estados da encomenda | [diagrama-de-maquina-de-estados/documentacao-maquina-de-estados.md](diagrama-de-maquina-de-estados/documentacao-maquina-de-estados.md) |
 | 11 | Protótipo: mapa de navegação e telas | [prototipo/mapa-do-site.md](prototipo/mapa-do-site.md) |
-| 12 | Modelagem UML (visão geral dos diagramas) | [docs/modelagemUML.md](DocumentacaoProjeto/modelagemUML.md) |
-| 13 | Resultados, considerações finais e referências | [docs/resultadoseconsideracoes.md](DocumentacaoProjeto/resultadoseconsideracoes.md) |
+| 12 | Modelagem UML (visão geral dos diagramas) | [DocumentacaoProjeto/modelagemUML.md](DocumentacaoProjeto/modelagemUML.md) |
+| 13 | Resultados, considerações finais e referências | [DocumentacaoProjeto/resultadoseconsideracoes.md](DocumentacaoProjeto/resultadoseconsideracoes.md) |
 
 ## Como os artefatos se conectam
 
