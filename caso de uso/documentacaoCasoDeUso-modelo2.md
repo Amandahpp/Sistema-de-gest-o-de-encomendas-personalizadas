@@ -1,6 +1,6 @@
 # Casos de uso
 
-![Diagrama de casos de uso](diagramacasosdeuso.drawio.png)
+![Diagrama de casos de uso](diagramadeuso.drawio.png)
 
 | UC | Nome | Ator principal | Requisitos e regras |
 | --- | --- | --- | --- |
