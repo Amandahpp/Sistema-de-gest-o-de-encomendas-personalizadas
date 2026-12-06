@@ -1,36 +1,7 @@
 # Máquina de estados da Encomenda
 
-![Máquina de estados](maquina-de-estados.png)
+![Máquina de estados](maquina-de-estados.drawio.png)
 
-*Figura 4 — [IMAGEM: exporte do draw.io com este nome]. Notação das transições: `evento [guarda] / ação`.*
-
-## Código Mermaid (para importar no draw.io)
-
-```mermaid
-stateDiagram-v2
-    direction TB
-    state "Aguardando aprovação do orçamento" as AguardandoAprovacao
-    state "Aguardando confirmação do pedido" as AguardandoConfirmacao
-    state "Aguardando produção" as AguardandoProducao
-    state "Em produção" as EmProducao
-    state "Aguardando retirada ou envio" as AguardandoRetirada
-    state "Entregue" as Entregue
-    state "Cancelada" as Cancelada
-
-    [*] --> AguardandoAprovacao : registrar encomenda / elaborar orçamento
-    AguardandoAprovacao --> AguardandoAprovacao : solicitar alteração / registrar alteração
-    AguardandoAprovacao --> AguardandoConfirmacao : aprovar orçamento
-    AguardandoAprovacao --> Cancelada : recusar orçamento
-    AguardandoConfirmacao --> AguardandoProducao : confirmar pedido
-    AguardandoConfirmacao --> Cancelada : cancelar
-    AguardandoProducao --> EmProducao : iniciar produção [orçamento aprovado e pedido confirmado]
-    AguardandoProducao --> Cancelada : cancelar
-    EmProducao --> AguardandoAprovacao : solicitar alteração / registrar alteração
-    EmProducao --> AguardandoRetirada : concluir produção
-    AguardandoRetirada --> Entregue : registrar entrega
-    Entregue --> [*]
-    Cancelada --> [*]
-```
 
 ## Estados
 
