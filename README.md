@@ -46,7 +46,7 @@ Modelar um sistema de gestão de encomendas personalizadas que centralize as inf
 
 ## 6. Documentação
 
-Toda a documentação está reunida em [**docs.md**](docs..md), que referencia cada pasta do projeto.
+Toda a documentação está reunida em [**DocumentacaoProjeto.md**](DocumentacaoProjeto.md), que referencia cada pasta do projeto.
 
 ## 7. Declaração de uso de IA
 
