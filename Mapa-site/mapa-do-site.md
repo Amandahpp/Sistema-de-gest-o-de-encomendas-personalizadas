@@ -2,7 +2,7 @@
 
 ## 1. Mapa do site
 
-![Mapa do site](mapa-do-site.png)
+![Mapa do site](mapa-site.drawio.png)
 
 
 ## 2. Telas
