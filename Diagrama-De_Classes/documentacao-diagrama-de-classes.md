@@ -2,6 +2,7 @@
 
 ![Diagrama de classes](diagrama-de-classes.png)
 
+
 O diagrama representa as principais entidades do sistema, seus atributos, métodos e relacionamentos, com base nos requisitos funcionais (RF01–RF10) e nas regras de negócio (RN01–RN07).
 
 ## Classes
