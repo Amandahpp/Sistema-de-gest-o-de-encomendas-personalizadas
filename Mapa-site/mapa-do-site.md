@@ -4,26 +4,6 @@
 
 ![Mapa do site](mapa-do-site.png)
 
-*Figura 5 — [IMAGEM: exporte do draw.io com este nome]. Do Menu Principal (T02) o usuário acessa as telas conforme o perfil. T11 é acessada de dentro de T08, T09 e T10 (include).*
-
-```mermaid
-flowchart TD
-    T01[T01 Login] --> T02[T02 Menu Principal]
-    T02 --> T03[T03 Cadastrar Cliente]
-    T02 --> T04[T04 Cadastrar Produto]
-    T02 --> T05[T05 Registrar Encomenda]
-    T02 --> T06[T06 Elaborar Orçamento]
-    T02 --> T07[T07 Resposta do Cliente]
-    T02 --> T08[T08 Atualizar Andamento]
-    T02 --> T09[T09 Registrar Pagamento]
-    T02 --> T10[T10 Cancelar Encomenda]
-    T02 --> T11[T11 Consultar Encomendas]
-    T02 --> T12[T12 Gerenciar Usuários]
-    T05 -. extend .-> T03
-    T08 -. include .-> T11
-    T09 -. include .-> T11
-    T10 -. include .-> T11
-```
 
 ## 2. Telas
 
