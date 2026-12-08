@@ -1,7 +1,7 @@
 # Sistema de Gestão de Encomendas Personalizadas
 
 **Disciplina:** Analise e Projetos de Sistemas — Ciência da Computação
-**Professor:** [PREENCHER]
+
 **Aluno:** Amanda Andreis Hoppe
 
 ## 1. Sobre o projeto
