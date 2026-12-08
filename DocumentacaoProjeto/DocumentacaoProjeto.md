@@ -12,7 +12,7 @@
 | 6 | Matriz de rastreabilidade | [DocumentacaoProjeto/rastreabilidade.md](rastreabilidade.md)|
 | 7 | Diagrama e documentação dos casos de uso | [caso-de-uso/documentacaoCasoDeUso.md](../caso-de-uso/documentacaoCasoDeUso.md) |
 | 8 | Diagrama de classes — modelo conceitual | [diagrama-de-classes-conceitual/documentacao-conceitual.md](../diagrama-de-classes-conceitual/documentacao-conceitual.md) |
-| 9 | Diagrama de classes — modelo de domínio | [Diagrama-De_Classes/documentacao-diagrama-de-classes.md](../Diagrama-De_Classes/documentacao-diagrama-de-classes.md)|
+| 9 | Diagrama de classes — modelo de domínio | [Diagrama-De_Classes/documentacao-diagrama-de-classes.md](../Diagrama-De_Classes/documentacao-diagrama-de-classes-2.md)|
 | 10 | Máquina de estados da encomenda | [diagrama-de-maquina-de-estados/documentacao-maquina-de-estados.md](../diagrama-de-maquina-de-estados/documentacao-maquina-de-estados.md)  |
 | 11 | Protótipo: mapa de navegação e telas | [prototipo/mapa-do-site.md](../Mapa-site/mapa-do-site.md) |
 | 12 | Modelagem UML (visão geral dos diagramas) | [DocumentacaoProjeto/modelagemUML.md](modelagemUML.md) |
