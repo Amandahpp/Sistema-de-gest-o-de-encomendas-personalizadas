@@ -1,6 +1,6 @@
 # Diagrama de Classes — Sistema de Gestão de Encomendas Personalizadas
 
-![Diagrama de classes](diagrama-de-classes.png)
+![Diagrama de classes](Diagrama-de-classes.drawio.png)
 
 
 O diagrama representa as principais entidades do sistema, seus atributos, métodos e relacionamentos, com base nos requisitos funcionais (RF01–RF10) e nas regras de negócio (RN01–RN07).
