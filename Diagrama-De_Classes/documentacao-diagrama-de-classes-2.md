@@ -1,6 +1,6 @@
 # Diagrama de classes — modelo de domínio
 
-![Diagrama de classes](diagrama-de-classes.png)
+![Diagrama de classes](Diagrama-de-classes.drawio.png)
 
 ## Classes
 
