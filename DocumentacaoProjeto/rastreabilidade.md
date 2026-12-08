@@ -25,8 +25,8 @@
 | RNF | Onde é atendido |
 | --- | --- |
 | RNF01 | Fluxos dos UCs com poucas etapas e telas T01 a T12. |
-| RNF02 | [PREENCHER: banco de dados ou arquivo escolhido] |
+| RNF02 | Atendido na implementação por um banco de dados relacional. O modelo de domínio já está estruturado para isso: cada classe (Cliente, Produto, Encomenda, ItemEncomenda, Orcamento, Alteracao, Pagamento) vira uma tabela.|
 | RNF03 | Login (UC01) e acesso restrito a usuários autenticados. |
 | RNF04 | Fluxos de exceção de UC03, UC04, UC05 e UC06. |
-| RNF05 | [PREENCHER: como as consultas serão feitas na implementação] |
+| RNF05 | Atendido na implementação com consultas filtradas por cliente, período, prazo e situação (T11), usando índices nesses campos. No protótipo, a tela T11 já define esses filtros. |
 | RNF06 | Perfis de `Usuario` e menu por perfil (T02). |
