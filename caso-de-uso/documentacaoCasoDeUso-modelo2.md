@@ -1,7 +1,6 @@
 # Casos de uso
 
-![Diagrama de casos de uso](diagrama-caso-de-uso.drawio,png)
-
+![Diagrama de casos de uso](diagrama-caso-de-uso.drawio.png)
 | UC | Nome | Ator principal | Requisitos e regras |
 | --- | --- | --- | --- |
 | UC01 | Fazer login | Usuário | RF11 |
